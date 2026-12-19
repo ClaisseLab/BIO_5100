@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -41,14 +41,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-6453f418aeef366c23116eb9cb0b6816.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-1242ccc02940432acd87c1b818d9cd49.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-39188f4d8b4d42bf3863292482db0b96.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -308,32 +308,14 @@ ul.task-list li input[type="checkbox"] {
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
-  <ul>
-  <li><a href="#summarizing-exploring-your-data" id="toc-summarizing-exploring-your-data" class="nav-link active" data-scroll-target="#summarizing-exploring-your-data">1) Summarizing &amp; Exploring Your Data</a>
   <ul class="collapse">
-  <li><a href="#additional-multivariate-data-prep-and-summarization-resources" id="toc-additional-multivariate-data-prep-and-summarization-resources" class="nav-link" data-scroll-target="#additional-multivariate-data-prep-and-summarization-resources">Additional multivariate data prep and summarization resources</a></li>
-  </ul></li>
+  <li><a href="#summarizing-exploring-your-data" id="toc-summarizing-exploring-your-data" class="nav-link active" data-scroll-target="#summarizing-exploring-your-data">1) Summarizing &amp; Exploring Your Data</a></li>
   <li><a href="#nmds-ordination-tutorial-info" id="toc-nmds-ordination-tutorial-info" class="nav-link" data-scroll-target="#nmds-ordination-tutorial-info">2) nMDS Ordination Tutorial &amp; Info</a>
   <ul class="collapse">
-  <li><a href="#before-class" id="toc-before-class" class="nav-link" data-scroll-target="#before-class">Before class</a>
-  <ul class="collapse">
-  <li><a href="#nmds-tutorial-files" id="toc-nmds-tutorial-files" class="nav-link" data-scroll-target="#nmds-tutorial-files">nMDS Tutorial files</a></li>
-  <li><a href="#additional-resources" id="toc-additional-resources" class="nav-link" data-scroll-target="#additional-resources">Additional resources</a></li>
-  <li><a href="#what-the-tutorial-covers" id="toc-what-the-tutorial-covers" class="nav-link" data-scroll-target="#what-the-tutorial-covers">What the tutorial covers</a></li>
-  </ul></li>
-  <li><a href="#main-analytical-choices" id="toc-main-analytical-choices" class="nav-link" data-scroll-target="#main-analytical-choices">Main analytical choices</a>
-  <ul class="collapse">
-  <li><a href="#sampling-unit" id="toc-sampling-unit" class="nav-link" data-scroll-target="#sampling-unit">Sampling unit</a></li>
-  <li><a href="#transformation" id="toc-transformation" class="nav-link" data-scroll-target="#transformation">Transformation</a></li>
-  <li><a href="#rare-taxa" id="toc-rare-taxa" class="nav-link" data-scroll-target="#rare-taxa">Rare taxa</a></li>
-  <li><a href="#interpreting-an-nmds" id="toc-interpreting-an-nmds" class="nav-link" data-scroll-target="#interpreting-an-nmds">Interpreting an nMDS</a></li>
-  <li><a href="#stress" id="toc-stress" class="nav-link" data-scroll-target="#stress">Stress</a></li>
-  </ul></li>
+  <li><a href="#before-class" id="toc-before-class" class="nav-link" data-scroll-target="#before-class">Before class</a></li>
+  <li><a href="#main-analytical-choices" id="toc-main-analytical-choices" class="nav-link" data-scroll-target="#main-analytical-choices">Main analytical choices</a></li>
   <li><a href="#permanova-using-adonis2-from-vegan" id="toc-permanova-using-adonis2-from-vegan" class="nav-link" data-scroll-target="#permanova-using-adonis2-from-vegan">PERMANOVA (using adonis2 from vegan)</a></li>
-  <li><a href="#what-to-report-in-methods-section-about-nmds-and-permanova" id="toc-what-to-report-in-methods-section-about-nmds-and-permanova" class="nav-link" data-scroll-target="#what-to-report-in-methods-section-about-nmds-and-permanova">What to report in Methods section about nMDS and PERMANOVA</a>
-  <ul class="collapse">
-  <li><a href="#practice-adapting-the-nmds-analysis-code-to-a-new-data-set" id="toc-practice-adapting-the-nmds-analysis-code-to-a-new-data-set" class="nav-link" data-scroll-target="#practice-adapting-the-nmds-analysis-code-to-a-new-data-set">Practice adapting the nMDS analysis code to a new data set</a></li>
-  </ul></li>
+  <li><a href="#what-to-report-in-methods-section-about-nmds-and-permanova" id="toc-what-to-report-in-methods-section-about-nmds-and-permanova" class="nav-link" data-scroll-target="#what-to-report-in-methods-section-about-nmds-and-permanova">What to report in Methods section about nMDS and PERMANOVA</a></li>
   </ul></li>
   <li><a href="#pca-principal-component-analysis" id="toc-pca-principal-component-analysis" class="nav-link" data-scroll-target="#pca-principal-component-analysis">3) (PCA) Principal component analysis</a>
   <ul class="collapse">
@@ -350,7 +332,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#additional-resources-2" id="toc-additional-resources-2" class="nav-link" data-scroll-target="#additional-resources-2">Additional resources</a></li>
   </ul></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/Multivariate_module.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
+<div class="toc-actions"><ul class="collapse"><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/Multivariate_module.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">

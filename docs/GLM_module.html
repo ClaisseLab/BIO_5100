@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -41,14 +41,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-6453f418aeef366c23116eb9cb0b6816.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-1242ccc02940432acd87c1b818d9cd49.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-39188f4d8b4d42bf3863292482db0b96.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -308,54 +308,26 @@ ul.task-list li input[type="checkbox"] {
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
-  <ul>
+  <ul class="collapse">
   <li><a href="#generalized-linear-models-overview" id="toc-generalized-linear-models-overview" class="nav-link active" data-scroll-target="#generalized-linear-models-overview">1) Generalized Linear Models: Overview</a>
   <ul class="collapse">
   <li><a href="#common-glm-response-distributions" id="toc-common-glm-response-distributions" class="nav-link" data-scroll-target="#common-glm-response-distributions">Common GLM response distributions</a></li>
   </ul></li>
   <li><a href="#count-data-tutorial-poisson-and-negative-binomial-regression" id="toc-count-data-tutorial-poisson-and-negative-binomial-regression" class="nav-link" data-scroll-target="#count-data-tutorial-poisson-and-negative-binomial-regression">2) Count Data Tutorial: Poisson and Negative Binomial Regression</a>
   <ul class="collapse">
-  <li><a href="#before-class" id="toc-before-class" class="nav-link" data-scroll-target="#before-class">Before class</a>
-  <ul class="collapse">
-  <li><a href="#tutorial-files" id="toc-tutorial-files" class="nav-link" data-scroll-target="#tutorial-files">Tutorial files</a></li>
-  <li><a href="#what-the-tutorial-covers" id="toc-what-the-tutorial-covers" class="nav-link" data-scroll-target="#what-the-tutorial-covers">What the tutorial covers</a></li>
-  </ul></li>
-  <li><a href="#main-analytical-choices" id="toc-main-analytical-choices" class="nav-link" data-scroll-target="#main-analytical-choices">Main analytical choices</a>
-  <ul class="collapse">
-  <li><a href="#response-distribution" id="toc-response-distribution" class="nav-link" data-scroll-target="#response-distribution">Response distribution</a></li>
-  <li><a href="#link-function" id="toc-link-function" class="nav-link" data-scroll-target="#link-function">Link function</a></li>
-  <li><a href="#continuous-and-categorical-predictors" id="toc-continuous-and-categorical-predictors" class="nav-link" data-scroll-target="#continuous-and-categorical-predictors">Continuous and categorical predictors</a></li>
-  <li><a href="#model-diagnostics" id="toc-model-diagnostics" class="nav-link" data-scroll-target="#model-diagnostics">Model diagnostics</a></li>
-  <li><a href="#comparing-models" id="toc-comparing-models" class="nav-link" data-scroll-target="#comparing-models">Comparing models</a></li>
-  <li><a href="#interpreting-model-predictions" id="toc-interpreting-model-predictions" class="nav-link" data-scroll-target="#interpreting-model-predictions">Interpreting model predictions</a></li>
-  </ul></li>
+  <li><a href="#before-class" id="toc-before-class" class="nav-link" data-scroll-target="#before-class">Before class</a></li>
+  <li><a href="#main-analytical-choices" id="toc-main-analytical-choices" class="nav-link" data-scroll-target="#main-analytical-choices">Main analytical choices</a></li>
   <li><a href="#what-to-report" id="toc-what-to-report" class="nav-link" data-scroll-target="#what-to-report">What to report</a></li>
-  <li><a href="#additional-resources" id="toc-additional-resources" class="nav-link" data-scroll-target="#additional-resources">Additional resources</a>
-  <ul class="collapse">
-  <li><a href="#count-data-glm-and-diagnostic-resources" id="toc-count-data-glm-and-diagnostic-resources" class="nav-link" data-scroll-target="#count-data-glm-and-diagnostic-resources">Count-data GLM and diagnostic resources</a></li>
-  <li><a href="#online-books-and-courses" id="toc-online-books-and-courses" class="nav-link" data-scroll-target="#online-books-and-courses">Online books and courses</a></li>
-  </ul></li>
+  <li><a href="#additional-resources" id="toc-additional-resources" class="nav-link" data-scroll-target="#additional-resources">Additional resources</a></li>
   </ul></li>
   <li><a href="#binomial-data-tutorial-logistic-regression" id="toc-binomial-data-tutorial-logistic-regression" class="nav-link" data-scroll-target="#binomial-data-tutorial-logistic-regression">3) Binomial Data Tutorial: Logistic Regression</a>
   <ul class="collapse">
-  <li><a href="#before-class-1" id="toc-before-class-1" class="nav-link" data-scroll-target="#before-class-1">Before class</a>
-  <ul class="collapse">
-  <li><a href="#tutorial-files-1" id="toc-tutorial-files-1" class="nav-link" data-scroll-target="#tutorial-files-1">Tutorial files</a></li>
-  <li><a href="#what-the-tutorial-covers-1" id="toc-what-the-tutorial-covers-1" class="nav-link" data-scroll-target="#what-the-tutorial-covers-1">What the tutorial covers</a></li>
-  </ul></li>
-  <li><a href="#main-analytical-choices-1" id="toc-main-analytical-choices-1" class="nav-link" data-scroll-target="#main-analytical-choices-1">Main analytical choices</a>
-  <ul class="collapse">
-  <li><a href="#response-distribution-1" id="toc-response-distribution-1" class="nav-link" data-scroll-target="#response-distribution-1">Response distribution</a></li>
-  <li><a href="#link-function-1" id="toc-link-function-1" class="nav-link" data-scroll-target="#link-function-1">Link function</a></li>
-  <li><a href="#continuous-and-categorical-predictors-1" id="toc-continuous-and-categorical-predictors-1" class="nav-link" data-scroll-target="#continuous-and-categorical-predictors-1">Continuous and categorical predictors</a></li>
-  <li><a href="#model-diagnostics-1" id="toc-model-diagnostics-1" class="nav-link" data-scroll-target="#model-diagnostics-1">Model diagnostics</a></li>
-  <li><a href="#comparing-models-1" id="toc-comparing-models-1" class="nav-link" data-scroll-target="#comparing-models-1">Comparing models</a></li>
-  <li><a href="#interpreting-model-predictions-1" id="toc-interpreting-model-predictions-1" class="nav-link" data-scroll-target="#interpreting-model-predictions-1">Interpreting model predictions</a></li>
-  </ul></li>
+  <li><a href="#before-class-1" id="toc-before-class-1" class="nav-link" data-scroll-target="#before-class-1">Before class</a></li>
+  <li><a href="#main-analytical-choices-1" id="toc-main-analytical-choices-1" class="nav-link" data-scroll-target="#main-analytical-choices-1">Main analytical choices</a></li>
   <li><a href="#what-to-report-1" id="toc-what-to-report-1" class="nav-link" data-scroll-target="#what-to-report-1">What to report</a></li>
   </ul></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/GLM_module.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
+<div class="toc-actions"><ul class="collapse"><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/GLM_module.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">

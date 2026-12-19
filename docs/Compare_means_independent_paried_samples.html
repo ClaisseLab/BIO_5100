@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 <meta name="author" content="Jeremy Claisse">
 <title>BIO 5100 Comparing Means from independent and paired samples – BIO 5100</title>
@@ -73,14 +73,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-6453f418aeef366c23116eb9cb0b6816.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-1242ccc02940432acd87c1b818d9cd49.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-39188f4d8b4d42bf3863292482db0b96.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
   "collapse-after": 3,
@@ -329,7 +329,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active"><h2 id="toc-title">On this page</h2>
    
-  <ul>
+  <ul class="collapse">
 <li><a href="#load-packages" id="toc-load-packages" class="nav-link active" data-scroll-target="#load-packages">Load Packages</a></li>
   <li><a href="#general-modeling-strategy" id="toc-general-modeling-strategy" class="nav-link" data-scroll-target="#general-modeling-strategy">General modeling strategy:</a></li>
   <li>
@@ -337,20 +337,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul class="collapse">
 <li><a href="#linear-model-w-a-categorical-x-explanatory-variable" id="toc-linear-model-w-a-categorical-x-explanatory-variable" class="nav-link" data-scroll-target="#linear-model-w-a-categorical-x-explanatory-variable">Linear model w/ a categorical X (explanatory) variable</a></li>
   <li><a href="#initial-exploratory-analysis" id="toc-initial-exploratory-analysis" class="nav-link" data-scroll-target="#initial-exploratory-analysis">Initial Exploratory Analysis</a></li>
-  <li>
-<a href="#checking-assumptions" id="toc-checking-assumptions" class="nav-link" data-scroll-target="#checking-assumptions">Checking assumptions</a>
-  <ul class="collapse">
-<li><a href="#in-practical-terms-just-check-to-make-sure-during-exploratory-analysis" id="toc-in-practical-terms-just-check-to-make-sure-during-exploratory-analysis" class="nav-link" data-scroll-target="#in-practical-terms-just-check-to-make-sure-during-exploratory-analysis">In practical terms just check to make sure during exploratory analysis:</a></li>
-  </ul>
-</li>
+  <li><a href="#checking-assumptions" id="toc-checking-assumptions" class="nav-link" data-scroll-target="#checking-assumptions">Checking assumptions</a></li>
   <li><a href="#descriptive-statistics-for-comparing-two-groups" id="toc-descriptive-statistics-for-comparing-two-groups" class="nav-link" data-scroll-target="#descriptive-statistics-for-comparing-two-groups">Descriptive Statistics for comparing two groups</a></li>
   <li><a href="#magnitude-of-the-effect-size" id="toc-magnitude-of-the-effect-size" class="nav-link" data-scroll-target="#magnitude-of-the-effect-size">Magnitude of the effect size</a></li>
-  <li>
-<a href="#fit-linear-model" id="toc-fit-linear-model" class="nav-link" data-scroll-target="#fit-linear-model">Fit linear model</a>
-  <ul class="collapse">
-<li><a href="#coefficient-table" id="toc-coefficient-table" class="nav-link" data-scroll-target="#coefficient-table">Coefficient table</a></li>
-  </ul>
-</li>
+  <li><a href="#fit-linear-model" id="toc-fit-linear-model" class="nav-link" data-scroll-target="#fit-linear-model">Fit linear model</a></li>
   <li><a href="#create-emmeans-table" id="toc-create-emmeans-table" class="nav-link" data-scroll-target="#create-emmeans-table">Create emmeans table</a></li>
   <li><a href="#points-means-plot-w-model-95-cis" id="toc-points-means-plot-w-model-95-cis" class="nav-link" data-scroll-target="#points-means-plot-w-model-95-cis">Points &amp; means plot w/ (model) 95% CIs</a></li>
   <li><a href="#contrasts-table-corresponding-effects-plot" id="toc-contrasts-table-corresponding-effects-plot" class="nav-link" data-scroll-target="#contrasts-table-corresponding-effects-plot">Contrasts table &amp; corresponding “effects” plot</a></li>
@@ -358,13 +348,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#combine-plots-into-a-single-results-figure" id="toc-combine-plots-into-a-single-results-figure" class="nav-link" data-scroll-target="#combine-plots-into-a-single-results-figure">Combine plots into a single results figure</a></li>
   <li><a href="#export-save-plot-to-a-.png-file-with-ggsave" id="toc-export-save-plot-to-a-.png-file-with-ggsave" class="nav-link" data-scroll-target="#export-save-plot-to-a-.png-file-with-ggsave">Export (save) plot to a .png file with ggsave()</a></li>
   <li><a href="#results-sentence" id="toc-results-sentence" class="nav-link" data-scroll-target="#results-sentence">Results sentence:</a></li>
-  <li>
-<a href="#two-sample-t-test-hypothesis-test" id="toc-two-sample-t-test-hypothesis-test" class="nav-link" data-scroll-target="#two-sample-t-test-hypothesis-test">Two-sample t-test (hypothesis test)</a>
-  <ul class="collapse">
-<li><a href="#welchs-t-test-is-default-that-the-t.test-function-in-r-runs" id="toc-welchs-t-test-is-default-that-the-t.test-function-in-r-runs" class="nav-link" data-scroll-target="#welchs-t-test-is-default-that-the-t.test-function-in-r-runs">Welch’s t-test is default that the <code>t.test()</code> function in R runs</a></li>
-  <li><a href="#extra-use-of-broom-package-tidy-function-w-t.test" id="toc-extra-use-of-broom-package-tidy-function-w-t.test" class="nav-link" data-scroll-target="#extra-use-of-broom-package-tidy-function-w-t.test">Extra: Use of broom package tidy() function w/ t.test()</a></li>
-  </ul>
-</li>
+  <li><a href="#two-sample-t-test-hypothesis-test" id="toc-two-sample-t-test-hypothesis-test" class="nav-link" data-scroll-target="#two-sample-t-test-hypothesis-test">Two-sample t-test (hypothesis test)</a></li>
   </ul>
 </li>
   <li>
@@ -376,26 +360,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#exploratory-analysis-with-the-difference-values" id="toc-exploratory-analysis-with-the-difference-values" class="nav-link" data-scroll-target="#exploratory-analysis-with-the-difference-values">Exploratory analysis with the difference values</a></li>
   <li><a href="#checking-assumptions-1" id="toc-checking-assumptions-1" class="nav-link" data-scroll-target="#checking-assumptions-1">Checking assumptions</a></li>
   <li><a href="#descriptive-statistics-of-the-difference-values" id="toc-descriptive-statistics-of-the-difference-values" class="nav-link" data-scroll-target="#descriptive-statistics-of-the-difference-values">Descriptive statistics of the difference values</a></li>
-  <li>
-<a href="#fit-linear-model-1" id="toc-fit-linear-model-1" class="nav-link" data-scroll-target="#fit-linear-model-1">Fit linear model</a>
-  <ul class="collapse">
-<li><a href="#coefficient-table-1" id="toc-coefficient-table-1" class="nav-link" data-scroll-target="#coefficient-table-1">Coefficient table</a></li>
-  </ul>
-</li>
+  <li><a href="#fit-linear-model-1" id="toc-fit-linear-model-1" class="nav-link" data-scroll-target="#fit-linear-model-1">Fit linear model</a></li>
   <li><a href="#create-emmeans-table-1" id="toc-create-emmeans-table-1" class="nav-link" data-scroll-target="#create-emmeans-table-1">Create emmeans table</a></li>
   <li><a href="#points-mean-plot-w-model-95-cis" id="toc-points-mean-plot-w-model-95-cis" class="nav-link" data-scroll-target="#points-mean-plot-w-model-95-cis">Points &amp; Mean plot w/ (model) 95% CIs</a></li>
   <li><a href="#combine-plots-into-a-single-results-figure-1" id="toc-combine-plots-into-a-single-results-figure-1" class="nav-link" data-scroll-target="#combine-plots-into-a-single-results-figure-1">Combine plots into a single results figure</a></li>
   <li><a href="#export-save-plot-to-a-.png-file-with-ggsave-1" id="toc-export-save-plot-to-a-.png-file-with-ggsave-1" class="nav-link" data-scroll-target="#export-save-plot-to-a-.png-file-with-ggsave-1">Export (save) plot to a .png file with ggsave()</a></li>
   <li><a href="#results-sentence-1" id="toc-results-sentence-1" class="nav-link" data-scroll-target="#results-sentence-1">Results sentence</a></li>
-  <li>
-<a href="#paired-sample-t-test-or-one-sample-t-test-w-mu-0" id="toc-paired-sample-t-test-or-one-sample-t-test-w-mu-0" class="nav-link" data-scroll-target="#paired-sample-t-test-or-one-sample-t-test-w-mu-0">Paired-Sample t-test (or one-sample t-test w/ mu = 0)</a>
-  <ul class="collapse">
-<li><a href="#extra-use-of-broom-package-tidy-function-w-t.test-1" id="toc-extra-use-of-broom-package-tidy-function-w-t.test-1" class="nav-link" data-scroll-target="#extra-use-of-broom-package-tidy-function-w-t.test-1">Extra: Use of broom package tidy() function w/ t.test()</a></li>
+  <li><a href="#paired-sample-t-test-or-one-sample-t-test-w-mu-0" id="toc-paired-sample-t-test-or-one-sample-t-test-w-mu-0" class="nav-link" data-scroll-target="#paired-sample-t-test-or-one-sample-t-test-w-mu-0">Paired-Sample t-test (or one-sample t-test w/ mu = 0)</a></li>
   </ul>
 </li>
-  </ul>
-</li>
-  </ul><div class="toc-actions"><ul><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/Compare_means_independent_paried_samples.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
+  </ul><div class="toc-actions"><ul class="collapse"><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/Compare_means_independent_paried_samples.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block default"><div class="quarto-title">

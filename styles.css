@@ -116,3 +116,41 @@ main.content h4 a:hover {
   display: flex;
   align-items: center;
 }
+
+/* R code blocks and console output ------------------------------------ */
+
+/* Improve readability of R code */
+main.content pre.sourceCode {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  padding: 0.9rem;
+  border-radius: 0.5rem;
+}
+
+/* Add spacing around code blocks */
+main.content div.sourceCode {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 0.5rem;
+}
+
+/* Distinguish console output from executable R code */
+main.content .cell-output pre {
+  font-size: 0.88rem;
+  line-height: 1.45;
+  padding-left: 0.9rem;
+  border-left: 3px solid var(--bs-border-color);
+}
+
+/* Improve appearance of inline code and function names */
+main.content :not(pre) > code {
+  padding: 0.12em 0.3em;
+  border-radius: 0.25rem;
+  background-color: rgba(var(--bs-body-color-rgb), 0.07);
+}
+
+/* Add spacing between figures and surrounding text */
+main.content .cell-output-display {
+  margin-top: 1.25rem;
+  margin-bottom: 1.75rem;
+}

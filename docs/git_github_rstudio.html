@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -76,14 +76,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-6453f418aeef366c23116eb9cb0b6816.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-1242ccc02940432acd87c1b818d9cd49.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-39188f4d8b4d42bf3863292482db0b96.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -343,45 +343,22 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
-  <ul>
-  <li><a href="#why-use-git-and-github" id="toc-why-use-git-and-github" class="nav-link active" data-scroll-target="#why-use-git-and-github">Why use Git and GitHub?</a>
   <ul class="collapse">
-  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link" data-scroll-target="#learning-objectives">Learning objectives</a></li>
-  </ul></li>
+  <li><a href="#why-use-git-and-github" id="toc-why-use-git-and-github" class="nav-link active" data-scroll-target="#why-use-git-and-github">Why use Git and GitHub?</a></li>
   <li><a href="#before-class-understand-the-basic-idea" id="toc-before-class-understand-the-basic-idea" class="nav-link" data-scroll-target="#before-class-understand-the-basic-idea">Before class: understand the basic idea</a></li>
   <li><a href="#plain-language-glossary" id="toc-plain-language-glossary" class="nav-link" data-scroll-target="#plain-language-glossary">Plain-language glossary</a></li>
-  <li><a href="#set-up-git-github-and-rstudio" id="toc-set-up-git-github-and-rstudio" class="nav-link" data-scroll-target="#set-up-git-github-and-rstudio">Set up Git, GitHub, and RStudio</a>
-  <ul class="collapse">
-  <li><a href="#create-a-github-account" id="toc-create-a-github-account" class="nav-link" data-scroll-target="#create-a-github-account">1. Create a GitHub account</a></li>
-  <li><a href="#check-for-git-then-install-or-update-it-if-needed" id="toc-check-for-git-then-install-or-update-it-if-needed" class="nav-link" data-scroll-target="#check-for-git-then-install-or-update-it-if-needed">2. Check for Git, then install or update it if needed</a></li>
-  <li><a href="#install-the-r-packages-used-for-setup" id="toc-install-the-r-packages-used-for-setup" class="nav-link" data-scroll-target="#install-the-r-packages-used-for-setup">3. Install the R packages used for setup</a></li>
-  <li><a href="#tell-git-your-name-and-email-address" id="toc-tell-git-your-name-and-email-address" class="nav-link" data-scroll-target="#tell-git-your-name-and-email-address">4. Tell Git your name and email address</a></li>
-  <li><a href="#create-and-securely-store-a-personal-access-token" id="toc-create-and-securely-store-a-personal-access-token" class="nav-link" data-scroll-target="#create-and-securely-store-a-personal-access-token">5. Create and securely store a personal access token</a></li>
-  <li><a href="#confirm-that-rstudio-detects-git" id="toc-confirm-that-rstudio-detects-git" class="nav-link" data-scroll-target="#confirm-that-rstudio-detects-git">6. Confirm that RStudio detects Git</a></li>
-  <li><a href="#github-education" id="toc-github-education" class="nav-link" data-scroll-target="#github-education">GitHub Education</a></li>
-  <li><a href="#install-github-desktop-as-a-troubleshooting-tool" id="toc-install-github-desktop-as-a-troubleshooting-tool" class="nav-link" data-scroll-target="#install-github-desktop-as-a-troubleshooting-tool">Install GitHub Desktop as a troubleshooting tool</a></li>
-  </ul></li>
-  <li><a href="#create-a-new-github-repo-for-an-rstudio-project" id="toc-create-a-new-github-repo-for-an-rstudio-project" class="nav-link" data-scroll-target="#create-a-new-github-repo-for-an-rstudio-project">Create a new GitHub repo for an RStudio Project</a>
-  <ul class="collapse">
-  <li><a href="#test-your-setup-using-the-new-repo" id="toc-test-your-setup-using-the-new-repo" class="nav-link" data-scroll-target="#test-your-setup-using-the-new-repo">Test your setup using the new repo</a></li>
-  </ul></li>
-  <li><a href="#organize-an-r-analysis-repository" id="toc-organize-an-r-analysis-repository" class="nav-link" data-scroll-target="#organize-an-r-analysis-repository">Organize an R analysis repository</a>
-  <ul class="collapse">
-  <li><a href="#optional-exclude-data-files-by-editing-your-.gitignore-file" id="toc-optional-exclude-data-files-by-editing-your-.gitignore-file" class="nav-link" data-scroll-target="#optional-exclude-data-files-by-editing-your-.gitignore-file">(Optional) Exclude data files by editing your .gitignore file</a></li>
-  <li><a href="#back-up-and-share-data-separately" id="toc-back-up-and-share-data-separately" class="nav-link" data-scroll-target="#back-up-and-share-data-separately">Back up and share data separately</a></li>
-  </ul></li>
+  <li><a href="#set-up-git-github-and-rstudio" id="toc-set-up-git-github-and-rstudio" class="nav-link" data-scroll-target="#set-up-git-github-and-rstudio">Set up Git, GitHub, and RStudio</a></li>
+  <li><a href="#create-a-new-github-repo-for-an-rstudio-project" id="toc-create-a-new-github-repo-for-an-rstudio-project" class="nav-link" data-scroll-target="#create-a-new-github-repo-for-an-rstudio-project">Create a new GitHub repo for an RStudio Project</a></li>
+  <li><a href="#organize-an-r-analysis-repository" id="toc-organize-an-r-analysis-repository" class="nav-link" data-scroll-target="#organize-an-r-analysis-repository">Organize an R analysis repository</a></li>
   <li><a href="#the-everyday-rstudio-workflow" id="toc-the-everyday-rstudio-workflow" class="nav-link" data-scroll-target="#the-everyday-rstudio-workflow">The everyday RStudio workflow</a></li>
-  <li><a href="#scenario-1-personal-version-control-and-an-off-computer-copy" id="toc-scenario-1-personal-version-control-and-an-off-computer-copy" class="nav-link" data-scroll-target="#scenario-1-personal-version-control-and-an-off-computer-copy">Scenario 1: Personal version control and an off-computer copy</a>
-  <ul class="collapse">
-  <li><a href="#what-should-be-tracked" id="toc-what-should-be-tracked" class="nav-link" data-scroll-target="#what-should-be-tracked">What should be tracked?</a></li>
-  </ul></li>
+  <li><a href="#scenario-1-personal-version-control-and-an-off-computer-copy" id="toc-scenario-1-personal-version-control-and-an-off-computer-copy" class="nav-link" data-scroll-target="#scenario-1-personal-version-control-and-an-off-computer-copy">Scenario 1: Personal version control and an off-computer copy</a></li>
   <li><a href="#scenario-2-student-and-pi-code-review" id="toc-scenario-2-student-and-pi-code-review" class="nav-link" data-scroll-target="#scenario-2-student-and-pi-code-review">Scenario 2: Student and PI code review</a></li>
   <li><a href="#scenario-3-public-portfolio-paper-repository-and-code-reuse" id="toc-scenario-3-public-portfolio-paper-repository-and-code-reuse" class="nav-link" data-scroll-target="#scenario-3-public-portfolio-paper-repository-and-code-reuse">Scenario 3: Public portfolio, paper repository, and code reuse</a></li>
   <li><a href="#preventing-and-handling-merge-conflicts" id="toc-preventing-and-handling-merge-conflicts" class="nav-link" data-scroll-target="#preventing-and-handling-merge-conflicts">Preventing and handling merge conflicts</a></li>
   <li><a href="#practice-the-complete-cycle" id="toc-practice-the-complete-cycle" class="nav-link" data-scroll-target="#practice-the-complete-cycle">Practice the complete cycle</a></li>
   <li><a href="#the-main-habits-to-remember" id="toc-the-main-habits-to-remember" class="nav-link" data-scroll-target="#the-main-habits-to-remember">The main habits to remember</a></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/git_github_rstudio.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
+<div class="toc-actions"><ul class="collapse"><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/git_github_rstudio.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">

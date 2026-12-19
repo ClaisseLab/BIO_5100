@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 <meta name="author" content="Jeremy Claisse">
 <meta name="dcterms.date" content="2026-08-15">
@@ -74,14 +74,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-6453f418aeef366c23116eb9cb0b6816.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-1242ccc02940432acd87c1b818d9cd49.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-39188f4d8b4d42bf3863292482db0b96.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
   "collapse-after": 3,
@@ -330,30 +330,18 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active"><h2 id="toc-title">On this page</h2>
    
-  <ul>
+  <ul class="collapse">
 <li><a href="#load-packages" id="toc-load-packages" class="nav-link active" data-scroll-target="#load-packages">Load Packages</a></li>
   <li>
 <a href="#general-modeling-strategy" id="toc-general-modeling-strategy" class="nav-link" data-scroll-target="#general-modeling-strategy">General modeling strategy:</a>
   <ul class="collapse">
-<li>
-<a href="#read-in-the-data-file" id="toc-read-in-the-data-file" class="nav-link" data-scroll-target="#read-in-the-data-file">Read-in the data file</a>
-  <ul class="collapse">
-<li><a href="#view-some-of-the-data" id="toc-view-some-of-the-data" class="nav-link" data-scroll-target="#view-some-of-the-data">View (some of) the data</a></li>
-  </ul>
-</li>
+<li><a href="#read-in-the-data-file" id="toc-read-in-the-data-file" class="nav-link" data-scroll-target="#read-in-the-data-file">Read-in the data file</a></li>
   </ul>
 </li>
   <li>
 <a href="#scatter-plots" id="toc-scatter-plots" class="nav-link" data-scroll-target="#scatter-plots">Scatter plots</a>
   <ul class="collapse">
-<li><a href="#a-scatter-plot-of-yellow-tang-length-cm-and-gonad-weight" id="toc-a-scatter-plot-of-yellow-tang-length-cm-and-gonad-weight" class="nav-link" data-scroll-target="#a-scatter-plot-of-yellow-tang-length-cm-and-gonad-weight">A scatter plot of yellow tang length cm and gonad weight:</a></li>
-  <li>
-<a href="#customizing-scatter-plots" id="toc-customizing-scatter-plots" class="nav-link" data-scroll-target="#customizing-scatter-plots">Customizing Scatter plots</a>
-  <ul class="collapse">
-<li><a href="#if-you-want-to-change-characteristics-size-color-shape-of-all-points" id="toc-if-you-want-to-change-characteristics-size-color-shape-of-all-points" class="nav-link" data-scroll-target="#if-you-want-to-change-characteristics-size-color-shape-of-all-points">If you want to change characteristics (size, color, shape) of ALL POINTS:</a></li>
-  <li><a href="#now-map-the-sex-variable-to-color-in-the-aes-in-the-scatter-plot-of-yellow-tang-length-cm-and-gonad-weight" id="toc-now-map-the-sex-variable-to-color-in-the-aes-in-the-scatter-plot-of-yellow-tang-length-cm-and-gonad-weight" class="nav-link" data-scroll-target="#now-map-the-sex-variable-to-color-in-the-aes-in-the-scatter-plot-of-yellow-tang-length-cm-and-gonad-weight">Now map the sex variable to color in the <code>aes()</code> in the scatter plot of yellow tang length cm and gonad weight:</a></li>
-  </ul>
-</li>
+<li><a href="#customizing-scatter-plots" id="toc-customizing-scatter-plots" class="nav-link" data-scroll-target="#customizing-scatter-plots">Customizing Scatter plots</a></li>
   <li><a href="#geom_smoothlowess-moving-average-curves" id="toc-geom_smoothlowess-moving-average-curves" class="nav-link" data-scroll-target="#geom_smoothlowess-moving-average-curves"><code>geom_smooth()</code><em>LOWESS moving average curves</em></a></li>
   </ul>
 </li>
@@ -369,8 +357,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li>
 <a href="#correlation-significance-tests" id="toc-correlation-significance-tests" class="nav-link" data-scroll-target="#correlation-significance-tests">Correlation Significance Tests</a>
   <ul class="collapse">
-<li><a href="#scatter-plot-of-data-to-assess-correlation-assumptions" id="toc-scatter-plot-of-data-to-assess-correlation-assumptions" class="nav-link" data-scroll-target="#scatter-plot-of-data-to-assess-correlation-assumptions">Scatter plot of data (to assess correlation assumptions)</a></li>
-  <li><a href="#assumptions-for-parametric-pearsons-correlation-coefficient-r-the-test" id="toc-assumptions-for-parametric-pearsons-correlation-coefficient-r-the-test" class="nav-link" data-scroll-target="#assumptions-for-parametric-pearsons-correlation-coefficient-r-the-test">Assumptions for parametric Pearson’s correlation coefficient r (&amp; the test)</a></li>
+<li><a href="#assumptions-for-parametric-pearsons-correlation-coefficient-r-the-test" id="toc-assumptions-for-parametric-pearsons-correlation-coefficient-r-the-test" class="nav-link" data-scroll-target="#assumptions-for-parametric-pearsons-correlation-coefficient-r-the-test">Assumptions for parametric Pearson’s correlation coefficient r (&amp; the test)</a></li>
   <li><a href="#correlation-hypothesis-test-with-cor.test" id="toc-correlation-hypothesis-test-with-cor.test" class="nav-link" data-scroll-target="#correlation-hypothesis-test-with-cor.test">Correlation hypothesis test with <code>cor.test()</code></a></li>
   <li><a href="#non-parametric-correlation-test-examples" id="toc-non-parametric-correlation-test-examples" class="nav-link" data-scroll-target="#non-parametric-correlation-test-examples">Non-parametric correlation test examples</a></li>
   </ul>
@@ -378,20 +365,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li>
 <a href="#lm-w-1-numeric-explanatory-variable-simple-linear-regression" id="toc-lm-w-1-numeric-explanatory-variable-simple-linear-regression" class="nav-link" data-scroll-target="#lm-w-1-numeric-explanatory-variable-simple-linear-regression">lm() w/ 1 Numeric Explanatory Variable (Simple Linear Regression)</a>
   <ul class="collapse">
-<li><a href="#does-cat-body-weight-explain-predict-cat-heart-weight" id="toc-does-cat-body-weight-explain-predict-cat-heart-weight" class="nav-link" data-scroll-target="#does-cat-body-weight-explain-predict-cat-heart-weight">Does cat body weight explain (predict) cat heart weight?</a></li>
-  <li><a href="#read-in-the-data" id="toc-read-in-the-data" class="nav-link" data-scroll-target="#read-in-the-data">Read in the data</a></li>
-  <li>
-<a href="#initial-exploratory-analysis" id="toc-initial-exploratory-analysis" class="nav-link" data-scroll-target="#initial-exploratory-analysis">Initial Exploratory Analysis</a>
-  <ul class="collapse">
-<li><a href="#initial-exploratory-scatter-plot" id="toc-initial-exploratory-scatter-plot" class="nav-link" data-scroll-target="#initial-exploratory-scatter-plot">Initial exploratory scatter plot</a></li>
-  </ul>
-</li>
-  <li>
-<a href="#fit-a-linear-regression-model-with-lm" id="toc-fit-a-linear-regression-model-with-lm" class="nav-link" data-scroll-target="#fit-a-linear-regression-model-with-lm">Fit a Linear Regression Model with <code>lm()</code></a>
-  <ul class="collapse">
-<li><a href="#regression-line-equation-y-b0-b1x" id="toc-regression-line-equation-y-b0-b1x" class="nav-link" data-scroll-target="#regression-line-equation-y-b0-b1x">Regression line equation (Y = <em>b</em><sub>0</sub> + <em>b</em><sub>1</sub>X):</a></li>
-  </ul>
-</li>
+<li><a href="#read-in-the-data" id="toc-read-in-the-data" class="nav-link" data-scroll-target="#read-in-the-data">Read in the data</a></li>
+  <li><a href="#initial-exploratory-analysis" id="toc-initial-exploratory-analysis" class="nav-link" data-scroll-target="#initial-exploratory-analysis">Initial Exploratory Analysis</a></li>
+  <li><a href="#fit-a-linear-regression-model-with-lm" id="toc-fit-a-linear-regression-model-with-lm" class="nav-link" data-scroll-target="#fit-a-linear-regression-model-with-lm">Fit a Linear Regression Model with <code>lm()</code></a></li>
   <li><a href="#coefficient-table---inference-with-the-slope-parameter-what-we-typically-care-about" id="toc-coefficient-table---inference-with-the-slope-parameter-what-we-typically-care-about" class="nav-link" data-scroll-target="#coefficient-table---inference-with-the-slope-parameter-what-we-typically-care-about">Coefficient table - Inference with the slope parameter (what we typically care about)</a></li>
   <li><a href="#making-predictions-with-your-linear-model-line-equation" id="toc-making-predictions-with-your-linear-model-line-equation" class="nav-link" data-scroll-target="#making-predictions-with-your-linear-model-line-equation">Making Predictions with your linear model line equation</a></li>
   <li><a href="#glance-output-w-linear-model-for-adjusted-r2-value" id="toc-glance-output-w-linear-model-for-adjusted-r2-value" class="nav-link" data-scroll-target="#glance-output-w-linear-model-for-adjusted-r2-value">Glance output w/ linear model for adjusted-R<sup>2</sup> value</a></li>
@@ -407,35 +383,20 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li>
 <a href="#assessing-the-quality-and-fit-of-your-model" id="toc-assessing-the-quality-and-fit-of-your-model" class="nav-link" data-scroll-target="#assessing-the-quality-and-fit-of-your-model">Assessing the quality and fit of your model</a>
   <ul class="collapse">
-<li><a href="#model-residuals-examining-them" id="toc-model-residuals-examining-them" class="nav-link" data-scroll-target="#model-residuals-examining-them">Model Residuals (examining them)</a></li>
-  <li><a href="#residuals-visualization" id="toc-residuals-visualization" class="nav-link" data-scroll-target="#residuals-visualization">Residuals visualization</a></li>
+<li><a href="#residuals-visualization" id="toc-residuals-visualization" class="nav-link" data-scroll-target="#residuals-visualization">Residuals visualization</a></li>
   <li><a href="#histogram-of-model-residuals" id="toc-histogram-of-model-residuals" class="nav-link" data-scroll-target="#histogram-of-model-residuals">Histogram of model residuals</a></li>
-  <li>
-<a href="#assumptions-of-simple-linear-regression" id="toc-assumptions-of-simple-linear-regression" class="nav-link" data-scroll-target="#assumptions-of-simple-linear-regression">Assumptions of simple linear regression</a>
-  <ul class="collapse">
-<li><a href="#a.-simple-random-sample-srs-from-each-population-group-or-treatment" id="toc-a.-simple-random-sample-srs-from-each-population-group-or-treatment" class="nav-link" data-scroll-target="#a.-simple-random-sample-srs-from-each-population-group-or-treatment">A. Simple random sample (SRS) from each population (group or treatment)</a></li>
-  <li><a href="#b.-observations-are-independent" id="toc-b.-observations-are-independent" class="nav-link" data-scroll-target="#b.-observations-are-independent">B. Observations are independent</a></li>
-  <li><a href="#c.-residuals-follow-a-normal-distribution-values-of-y-vary-normally-around-mean-of-y" id="toc-c.-residuals-follow-a-normal-distribution-values-of-y-vary-normally-around-mean-of-y" class="nav-link" data-scroll-target="#c.-residuals-follow-a-normal-distribution-values-of-y-vary-normally-around-mean-of-y">C. Residuals follow a normal distribution (values of y vary normally around mean of y)</a></li>
-  <li><a href="#d.-equal-variance-around-the-regression-line-homoscedasticity" id="toc-d.-equal-variance-around-the-regression-line-homoscedasticity" class="nav-link" data-scroll-target="#d.-equal-variance-around-the-regression-line-homoscedasticity">D. Equal variance around the regression line (homoscedasticity)</a></li>
-  <li><a href="#e.-relationship-between-the-variables-is-linear" id="toc-e.-relationship-between-the-variables-is-linear" class="nav-link" data-scroll-target="#e.-relationship-between-the-variables-is-linear">E. Relationship between the variables is linear</a></li>
-  </ul>
-</li>
+  <li><a href="#assumptions-of-simple-linear-regression" id="toc-assumptions-of-simple-linear-regression" class="nav-link" data-scroll-target="#assumptions-of-simple-linear-regression">Assumptions of simple linear regression</a></li>
   <li><a href="#typical-linear-regression-diagnostic-plots" id="toc-typical-linear-regression-diagnostic-plots" class="nav-link" data-scroll-target="#typical-linear-regression-diagnostic-plots">Typical linear regression “Diagnostic Plots”</a></li>
   <li><a href="#plot-1-residuals-vs-fitted" id="toc-plot-1-residuals-vs-fitted" class="nav-link" data-scroll-target="#plot-1-residuals-vs-fitted">Plot (1) Residuals vs Fitted</a></li>
   <li><a href="#plot-2-normal-q-q-plot" id="toc-plot-2-normal-q-q-plot" class="nav-link" data-scroll-target="#plot-2-normal-q-q-plot">Plot (2) Normal Q-Q plot</a></li>
   <li><a href="#plot-3-scale-location" id="toc-plot-3-scale-location" class="nav-link" data-scroll-target="#plot-3-scale-location">Plot (3) Scale-Location</a></li>
   <li><a href="#plot-4-residuals-vs.-leverage-cooks-distance---highly-influential-points" id="toc-plot-4-residuals-vs.-leverage-cooks-distance---highly-influential-points" class="nav-link" data-scroll-target="#plot-4-residuals-vs.-leverage-cooks-distance---highly-influential-points">Plot (4) Residuals vs.&nbsp;<strong><em>Leverage</em></strong> <strong>(</strong>Cook’s distance - Highly Influential Points)</a></li>
   <li><a href="#residuals-vs.-leverage-plot" id="toc-residuals-vs.-leverage-plot" class="nav-link" data-scroll-target="#residuals-vs.-leverage-plot">Residuals vs.&nbsp;Leverage plot</a></li>
-  <li>
-<a href="#remove-most-influential-point-and-plot-the-new-line-to-see-how-much-it-influences-the-model-the-line" id="toc-remove-most-influential-point-and-plot-the-new-line-to-see-how-much-it-influences-the-model-the-line" class="nav-link" data-scroll-target="#remove-most-influential-point-and-plot-the-new-line-to-see-how-much-it-influences-the-model-the-line">Remove most influential point and plot the new line to see how much it influences the model (the line)</a>
-  <ul class="collapse">
-<li><a href="#how-much-did-removing-that-big-cat-data-point-impact-the-model-i.e.-did-the-line-slope-change" id="toc-how-much-did-removing-that-big-cat-data-point-impact-the-model-i.e.-did-the-line-slope-change" class="nav-link" data-scroll-target="#how-much-did-removing-that-big-cat-data-point-impact-the-model-i.e.-did-the-line-slope-change">How much did removing that big cat data point impact the model (i.e., did the line slope change)?</a></li>
-  </ul>
-</li>
+  <li><a href="#remove-most-influential-point-and-plot-the-new-line-to-see-how-much-it-influences-the-model-the-line" id="toc-remove-most-influential-point-and-plot-the-new-line-to-see-how-much-it-influences-the-model-the-line" class="nav-link" data-scroll-target="#remove-most-influential-point-and-plot-the-new-line-to-see-how-much-it-influences-the-model-the-line">Remove most influential point and plot the new line to see how much it influences the model (the line)</a></li>
   <li><a href="#demo-label-data-points-by-their-row-number" id="toc-demo-label-data-points-by-their-row-number" class="nav-link" data-scroll-target="#demo-label-data-points-by-their-row-number">(Demo) Label data points by their row number</a></li>
   </ul>
 </li>
-  </ul><div class="toc-actions"><ul><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/Correlation_Regression_Inference.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
+  </ul><div class="toc-actions"><ul class="collapse"><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/Correlation_Regression_Inference.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block default"><div class="quarto-title">

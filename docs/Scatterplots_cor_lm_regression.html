@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 <meta name="author" content="Jeremy Claisse">
 <meta name="dcterms.date" content="2024-04-19">
@@ -74,14 +74,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-6453f418aeef366c23116eb9cb0b6816.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-1242ccc02940432acd87c1b818d9cd49.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-39188f4d8b4d42bf3863292482db0b96.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
   "collapse-after": 3,
@@ -330,32 +330,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active"><h2 id="toc-title">On this page</h2>
    
-  <ul>
-<li><a href="#load-packages" id="toc-load-packages" class="nav-link active" data-scroll-target="#load-packages">Load Packages</a></li>
-  <li>
-<a href="#read-in-the-data-file" id="toc-read-in-the-data-file" class="nav-link" data-scroll-target="#read-in-the-data-file">Read-in the data file</a>
   <ul class="collapse">
-<li><a href="#view-some-of-the-data" id="toc-view-some-of-the-data" class="nav-link" data-scroll-target="#view-some-of-the-data">View (some of) the data</a></li>
-  </ul>
-</li>
+<li><a href="#load-packages" id="toc-load-packages" class="nav-link active" data-scroll-target="#load-packages">Load Packages</a></li>
+  <li><a href="#read-in-the-data-file" id="toc-read-in-the-data-file" class="nav-link" data-scroll-target="#read-in-the-data-file">Read-in the data file</a></li>
   <li><a href="#change-the-class-of-variable-location" id="toc-change-the-class-of-variable-location" class="nav-link" data-scroll-target="#change-the-class-of-variable-location">Change the class of variable location</a></li>
   <li>
 <a href="#scatter-plots" id="toc-scatter-plots" class="nav-link" data-scroll-target="#scatter-plots">Scatter plots</a>
   <ul class="collapse">
-<li><a href="#scatter-plot-of-yellow-tang-length-and-gonad-weight" id="toc-scatter-plot-of-yellow-tang-length-and-gonad-weight" class="nav-link" data-scroll-target="#scatter-plot-of-yellow-tang-length-and-gonad-weight">Scatter plot of yellow tang length and gonad weight:</a></li>
-  <li>
-<a href="#customizing-scatter-plots" id="toc-customizing-scatter-plots" class="nav-link" data-scroll-target="#customizing-scatter-plots">Customizing Scatter plots</a>
-  <ul class="collapse">
-<li><a href="#change-characteristics-size-color-shape-of-all-points" id="toc-change-characteristics-size-color-shape-of-all-points" class="nav-link" data-scroll-target="#change-characteristics-size-color-shape-of-all-points">Change characteristics (size, color, shape) of ALL POINTS:</a></li>
-  <li><a href="#map-a-variable-to-color" id="toc-map-a-variable-to-color" class="nav-link" data-scroll-target="#map-a-variable-to-color">Map a variable to color</a></li>
-  </ul>
-</li>
-  <li>
-<a href="#geom_smooth-to-add-lowess-moving-average-curve" id="toc-geom_smooth-to-add-lowess-moving-average-curve" class="nav-link" data-scroll-target="#geom_smooth-to-add-lowess-moving-average-curve"><code>geom_smooth()</code> to add LOWESS moving average curve</a>
-  <ul class="collapse">
-<li><a href="#adjust-the-span-argument" id="toc-adjust-the-span-argument" class="nav-link" data-scroll-target="#adjust-the-span-argument">Adjust the <code>span</code> argument</a></li>
-  </ul>
-</li>
+<li><a href="#customizing-scatter-plots" id="toc-customizing-scatter-plots" class="nav-link" data-scroll-target="#customizing-scatter-plots">Customizing Scatter plots</a></li>
+  <li><a href="#geom_smooth-to-add-lowess-moving-average-curve" id="toc-geom_smooth-to-add-lowess-moving-average-curve" class="nav-link" data-scroll-target="#geom_smooth-to-add-lowess-moving-average-curve"><code>geom_smooth()</code> to add LOWESS moving average curve</a></li>
   </ul>
 </li>
   <li>
@@ -367,22 +350,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#guess-the-correlation-coefficient" id="toc-guess-the-correlation-coefficient" class="nav-link" data-scroll-target="#guess-the-correlation-coefficient">Guess the correlation coefficient:</a></li>
   </ul>
 </li>
-  <li>
-<a href="#general-linear-models-overview" id="toc-general-linear-models-overview" class="nav-link" data-scroll-target="#general-linear-models-overview">General Linear Models Overview</a>
-  <ul class="collapse">
-<li><a href="#examples-to-illustrate-relationships-to-traditional-inference-methods-well-be-covering-this-semester" id="toc-examples-to-illustrate-relationships-to-traditional-inference-methods-well-be-covering-this-semester" class="nav-link" data-scroll-target="#examples-to-illustrate-relationships-to-traditional-inference-methods-well-be-covering-this-semester">Examples to illustrate relationships to traditional inference methods we’ll be covering this semester</a></li>
-  </ul>
-</li>
+  <li><a href="#general-linear-models-overview" id="toc-general-linear-models-overview" class="nav-link" data-scroll-target="#general-linear-models-overview">General Linear Models Overview</a></li>
   <li>
 <a href="#simple-linear-regression" id="toc-simple-linear-regression" class="nav-link" data-scroll-target="#simple-linear-regression">Simple Linear Regression</a>
   <ul class="collapse">
-<li>
-<a href="#fitting-a-linear-regression-model-with-lm" id="toc-fitting-a-linear-regression-model-with-lm" class="nav-link" data-scroll-target="#fitting-a-linear-regression-model-with-lm">Fitting a Linear Regression Model with <code>lm()</code></a>
-  <ul class="collapse">
-<li><a href="#does-yellow-tang-length-explain-predict-gonad-weight" id="toc-does-yellow-tang-length-explain-predict-gonad-weight" class="nav-link" data-scroll-target="#does-yellow-tang-length-explain-predict-gonad-weight">does yellow tang length explain (predict) gonad weight?</a></li>
-  <li><a href="#regression-line-equation-y-b0-b1x" id="toc-regression-line-equation-y-b0-b1x" class="nav-link" data-scroll-target="#regression-line-equation-y-b0-b1x">Regression line equation (Y = <em>b</em><sub>0</sub> + <em>b</em><sub>1</sub>X):</a></li>
-  </ul>
-</li>
+<li><a href="#fitting-a-linear-regression-model-with-lm" id="toc-fitting-a-linear-regression-model-with-lm" class="nav-link" data-scroll-target="#fitting-a-linear-regression-model-with-lm">Fitting a Linear Regression Model with <code>lm()</code></a></li>
   <li><a href="#add-the-regression-line-to-your-plot-w-geom_smooth" id="toc-add-the-regression-line-to-your-plot-w-geom_smooth" class="nav-link" data-scroll-target="#add-the-regression-line-to-your-plot-w-geom_smooth"><strong>Add the regression line to your plot w/ geom_smooth()</strong></a></li>
   </ul>
 </li>
@@ -397,31 +369,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#residuals-vs-predictor-plot" id="toc-residuals-vs-predictor-plot" class="nav-link" data-scroll-target="#residuals-vs-predictor-plot"><strong>Residuals vs Predictor Plot</strong></a></li>
   <li><a href="#high-leverageinfluence-points" id="toc-high-leverageinfluence-points" class="nav-link" data-scroll-target="#high-leverageinfluence-points"><strong>High Leverage/Influence Points</strong></a></li>
   <li><a href="#how-do-residual-plots-look-in-a-better-fitting-model" id="toc-how-do-residual-plots-look-in-a-better-fitting-model" class="nav-link" data-scroll-target="#how-do-residual-plots-look-in-a-better-fitting-model">How do residual plots look in a better fitting model?</a></li>
-  <li>
-<a href="#making-predictions-with-your-linear-model-line-equation" id="toc-making-predictions-with-your-linear-model-line-equation" class="nav-link" data-scroll-target="#making-predictions-with-your-linear-model-line-equation">Making Predictions with your linear model line equation</a>
-  <ul class="collapse">
-<li><a href="#calculate-the-predicted-gonad-weight-for-length-of-20-cm-using-the-linear-model" id="toc-calculate-the-predicted-gonad-weight-for-length-of-20-cm-using-the-linear-model" class="nav-link" data-scroll-target="#calculate-the-predicted-gonad-weight-for-length-of-20-cm-using-the-linear-model">Calculate the predicted gonad weight for length of 20 cm using the linear model</a></li>
-  <li><a href="#can-also-use-the-predict-function-to-predict-y-values-for-a-given-x" id="toc-can-also-use-the-predict-function-to-predict-y-values-for-a-given-x" class="nav-link" data-scroll-target="#can-also-use-the-predict-function-to-predict-y-values-for-a-given-x">Can also use the <code>predict()</code> function to predict y values for a given x</a></li>
-  <li><a href="#visualize-a-prediction-by-adding-lines-to-the-plot" id="toc-visualize-a-prediction-by-adding-lines-to-the-plot" class="nav-link" data-scroll-target="#visualize-a-prediction-by-adding-lines-to-the-plot">Visualize a prediction by adding lines to the plot</a></li>
+  <li><a href="#making-predictions-with-your-linear-model-line-equation" id="toc-making-predictions-with-your-linear-model-line-equation" class="nav-link" data-scroll-target="#making-predictions-with-your-linear-model-line-equation">Making Predictions with your linear model line equation</a></li>
   </ul>
 </li>
-  </ul>
-</li>
-  <li>
-<a href="#linear-transformations" id="toc-linear-transformations" class="nav-link" data-scroll-target="#linear-transformations">Linear Transformations</a>
-  <ul class="collapse">
-<li><a href="#scatter-plot-of-yellow-tang-length-in-cm-and-inches." id="toc-scatter-plot-of-yellow-tang-length-in-cm-and-inches." class="nav-link" data-scroll-target="#scatter-plot-of-yellow-tang-length-in-cm-and-inches.">Scatter plot of yellow tang length in cm and inches.</a></li>
-  </ul>
-</li>
+  <li><a href="#linear-transformations" id="toc-linear-transformations" class="nav-link" data-scroll-target="#linear-transformations">Linear Transformations</a></li>
   <li>
 <a href="#normal-distributions-demo-plots" id="toc-normal-distributions-demo-plots" class="nav-link" data-scroll-target="#normal-distributions-demo-plots">Normal distributions (demo plots)</a>
   <ul class="collapse">
-<li><a href="#how-many-normal-distributions-are-there" id="toc-how-many-normal-distributions-are-there" class="nav-link" data-scroll-target="#how-many-normal-distributions-are-there">How many “Normal” distributions are there?</a></li>
-  <li><a href="#standard-normal-distribution" id="toc-standard-normal-distribution" class="nav-link" data-scroll-target="#standard-normal-distribution">Standard Normal Distribution</a></li>
-  <li><a href="#normal-vs.-t-distributions" id="toc-normal-vs.-t-distributions" class="nav-link" data-scroll-target="#normal-vs.-t-distributions">Normal vs.&nbsp;t distributions</a></li>
+<li><a href="#normal-vs.-t-distributions" id="toc-normal-vs.-t-distributions" class="nav-link" data-scroll-target="#normal-vs.-t-distributions">Normal vs.&nbsp;t distributions</a></li>
   </ul>
 </li>
-  </ul><div class="toc-actions"><ul><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/Scatterplots_cor_lm_regression.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
+  </ul><div class="toc-actions"><ul class="collapse"><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/Scatterplots_cor_lm_regression.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block default"><div class="quarto-title">

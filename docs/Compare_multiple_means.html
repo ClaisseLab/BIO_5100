@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 <meta name="author" content="Jeremy Claisse">
 <meta name="dcterms.date" content="2026-08-15">
@@ -74,14 +74,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-6453f418aeef366c23116eb9cb0b6816.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-1242ccc02940432acd87c1b818d9cd49.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-39188f4d8b4d42bf3863292482db0b96.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
   "collapse-after": 3,
@@ -330,7 +330,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active"><h2 id="toc-title">On this page</h2>
    
-  <ul>
+  <ul class="collapse">
 <li><a href="#load-packages" id="toc-load-packages" class="nav-link active" data-scroll-target="#load-packages">Load Packages</a></li>
   <li><a href="#general-modeling-strategy" id="toc-general-modeling-strategy" class="nav-link" data-scroll-target="#general-modeling-strategy">General modeling strategy:</a></li>
   <li>
@@ -345,14 +345,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li>
 <a href="#assumptions-checking" id="toc-assumptions-checking" class="nav-link" data-scroll-target="#assumptions-checking">“Assumptions checking”</a>
   <ul class="collapse">
-<li>
-<a href="#linear-model-assumptions" id="toc-linear-model-assumptions" class="nav-link" data-scroll-target="#linear-model-assumptions">Linear model assumptions</a>
-  <ul class="collapse">
-<li><a href="#a.-simple-random-sample-srs-from-each-population-group-or-treatment-b.-observations-are-independent" id="toc-a.-simple-random-sample-srs-from-each-population-group-or-treatment-b.-observations-are-independent" class="nav-link" data-scroll-target="#a.-simple-random-sample-srs-from-each-population-group-or-treatment-b.-observations-are-independent">A. simple random sample (SRS) from each population (group or treatment) &amp; B. Observations are independent</a></li>
-  <li><a href="#c.-residuals-follow-a-normal-distribution" id="toc-c.-residuals-follow-a-normal-distribution" class="nav-link" data-scroll-target="#c.-residuals-follow-a-normal-distribution">C. Residuals follow a normal distribution</a></li>
-  <li><a href="#d.-check-for-equal-variances-among-groups-homoscedasticity" id="toc-d.-check-for-equal-variances-among-groups-homoscedasticity" class="nav-link" data-scroll-target="#d.-check-for-equal-variances-among-groups-homoscedasticity">D. Check for <strong>“equal” variances among groups (<em>homoscedasticity</em>)</strong></a></li>
-  </ul>
-</li>
+<li><a href="#linear-model-assumptions" id="toc-linear-model-assumptions" class="nav-link" data-scroll-target="#linear-model-assumptions">Linear model assumptions</a></li>
   <li><a href="#what-you-can-write-in-thesis-or-paper-methods-about-assumptions-checking" id="toc-what-you-can-write-in-thesis-or-paper-methods-about-assumptions-checking" class="nav-link" data-scroll-target="#what-you-can-write-in-thesis-or-paper-methods-about-assumptions-checking"><strong>What you can write in thesis or paper methods <em>about assumptions checking</em>:</strong></a></li>
   <li><a href="#what-if-data-do-not-meet-assumptions" id="toc-what-if-data-do-not-meet-assumptions" class="nav-link" data-scroll-target="#what-if-data-do-not-meet-assumptions">What if data do not meet assumptions?</a></li>
   </ul>
@@ -363,46 +356,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li>
 <a href="#pairwise-differences-between-means-in-contrasts-table-2-options" id="toc-pairwise-differences-between-means-in-contrasts-table-2-options" class="nav-link" data-scroll-target="#pairwise-differences-between-means-in-contrasts-table-2-options">Pairwise differences between means in contrasts table (2 options)</a>
   <ul class="collapse">
-<li>
-<a href="#option-1-tukey-honestly-significant-difference-hsd-contrasts-table-corresponding-effects-plot-w-adjusted-95-cis-and-p-values" id="toc-option-1-tukey-honestly-significant-difference-hsd-contrasts-table-corresponding-effects-plot-w-adjusted-95-cis-and-p-values" class="nav-link" data-scroll-target="#option-1-tukey-honestly-significant-difference-hsd-contrasts-table-corresponding-effects-plot-w-adjusted-95-cis-and-p-values"><strong>Option 1: Tukey Honestly Significant Difference (HSD)</strong> contrasts table &amp; corresponding “effects” plot w/ adjusted 95% CIs and p-values</a>
-  <ul class="collapse">
-<li><a href="#effects-plot-w-95-ci-tukey-hsd-all-pairwise-comparisons-version" id="toc-effects-plot-w-95-ci-tukey-hsd-all-pairwise-comparisons-version" class="nav-link" data-scroll-target="#effects-plot-w-95-ci-tukey-hsd-all-pairwise-comparisons-version">Effects plot w/ 95% CI (Tukey HSD all pairwise comparisons version)</a></li>
-  </ul>
-</li>
-  <li>
-<a href="#option-2-pre-planned-contrasts-no-adjustments-contrasts-table-corresponding-effects-plot-w-95-ci-and-p-values" id="toc-option-2-pre-planned-contrasts-no-adjustments-contrasts-table-corresponding-effects-plot-w-95-ci-and-p-values" class="nav-link" data-scroll-target="#option-2-pre-planned-contrasts-no-adjustments-contrasts-table-corresponding-effects-plot-w-95-ci-and-p-values">Option 2: Pre-planned contrasts (no adjustments) contrasts table &amp; corresponding “effects” plot w/ 95% CI and p-values</a>
-  <ul class="collapse">
-<li><a href="#pre-planned-contrasts-and-associated-plot-of-mean-pairwise-differences-w-95-cis" id="toc-pre-planned-contrasts-and-associated-plot-of-mean-pairwise-differences-w-95-cis" class="nav-link" data-scroll-target="#pre-planned-contrasts-and-associated-plot-of-mean-pairwise-differences-w-95-cis">Pre-planned contrasts and associated plot of mean pairwise differences w/ 95% CIs</a></li>
-  <li><a href="#effects-plot-w-95-ci-preplanned-contrasts-version" id="toc-effects-plot-w-95-ci-preplanned-contrasts-version" class="nav-link" data-scroll-target="#effects-plot-w-95-ci-preplanned-contrasts-version">Effects plot w/ 95% CI (preplanned contrasts version)</a></li>
-  <li><a href="#table-of-all-pairwise-contrasts-no-adjustments-to-include-in-appendix-etc." id="toc-table-of-all-pairwise-contrasts-no-adjustments-to-include-in-appendix-etc." class="nav-link" data-scroll-target="#table-of-all-pairwise-contrasts-no-adjustments-to-include-in-appendix-etc.">Table of all pairwise contrasts no adjustments (to include in appendix etc.)</a></li>
-  </ul>
-</li>
-  <li>
-<a href="#combine-plots-into-a-single-primary-results-figure" id="toc-combine-plots-into-a-single-primary-results-figure" class="nav-link" data-scroll-target="#combine-plots-into-a-single-primary-results-figure">Combine plots into a single primary results figure</a>
-  <ul class="collapse">
-<li><a href="#option-1-tukey-hsd-all-pairwise-comparisons-versions-with-adjusted-difference-p-values-and-95-cis" id="toc-option-1-tukey-hsd-all-pairwise-comparisons-versions-with-adjusted-difference-p-values-and-95-cis" class="nav-link" data-scroll-target="#option-1-tukey-hsd-all-pairwise-comparisons-versions-with-adjusted-difference-p-values-and-95-cis">Option 1: Tukey HSD all pairwise comparisons versions (with adjusted difference p-values and 95% CIs)</a></li>
-  <li><a href="#option-2-preplanned-contrasts-version-with-no-adjustment-of-p-values-or-95-cis" id="toc-option-2-preplanned-contrasts-version-with-no-adjustment-of-p-values-or-95-cis" class="nav-link" data-scroll-target="#option-2-preplanned-contrasts-version-with-no-adjustment-of-p-values-or-95-cis">Option 2: Preplanned contrasts version (with NO adjustment of p-values or 95% CIs)</a></li>
-  </ul>
-</li>
+<li><a href="#option-1-tukey-honestly-significant-difference-hsd-contrasts-table-corresponding-effects-plot-w-adjusted-95-cis-and-p-values" id="toc-option-1-tukey-honestly-significant-difference-hsd-contrasts-table-corresponding-effects-plot-w-adjusted-95-cis-and-p-values" class="nav-link" data-scroll-target="#option-1-tukey-honestly-significant-difference-hsd-contrasts-table-corresponding-effects-plot-w-adjusted-95-cis-and-p-values"><strong>Option 1: Tukey Honestly Significant Difference (HSD)</strong> contrasts table &amp; corresponding “effects” plot w/ adjusted 95% CIs and p-values</a></li>
+  <li><a href="#option-2-pre-planned-contrasts-no-adjustments-contrasts-table-corresponding-effects-plot-w-95-ci-and-p-values" id="toc-option-2-pre-planned-contrasts-no-adjustments-contrasts-table-corresponding-effects-plot-w-95-ci-and-p-values" class="nav-link" data-scroll-target="#option-2-pre-planned-contrasts-no-adjustments-contrasts-table-corresponding-effects-plot-w-95-ci-and-p-values">Option 2: Pre-planned contrasts (no adjustments) contrasts table &amp; corresponding “effects” plot w/ 95% CI and p-values</a></li>
+  <li><a href="#combine-plots-into-a-single-primary-results-figure" id="toc-combine-plots-into-a-single-primary-results-figure" class="nav-link" data-scroll-target="#combine-plots-into-a-single-primary-results-figure">Combine plots into a single primary results figure</a></li>
   </ul>
 </li>
   <li><a href="#write-save-plot-to-a-.png-file-with-ggsave" id="toc-write-save-plot-to-a-.png-file-with-ggsave" class="nav-link" data-scroll-target="#write-save-plot-to-a-.png-file-with-ggsave">Write (save) plot to a .png file with ggsave()</a></li>
   <li><a href="#pairwise-mean-differences-expressed-as-a" id="toc-pairwise-mean-differences-expressed-as-a" class="nav-link" data-scroll-target="#pairwise-mean-differences-expressed-as-a"><strong>Pairwise mean differences expressed as a %</strong></a></li>
   <li><a href="#write-results-sentences" id="toc-write-results-sentences" class="nav-link" data-scroll-target="#write-results-sentences">Write results sentences</a></li>
-  <li>
-<a href="#optional-one-way-anova-hypothesis-test" id="toc-optional-one-way-anova-hypothesis-test" class="nav-link" data-scroll-target="#optional-one-way-anova-hypothesis-test">(Optional) One-way ANOVA (hypothesis test)</a>
-  <ul class="collapse">
-<li><a href="#anova-table-w-anova-function-using-linear-model-object" id="toc-anova-table-w-anova-function-using-linear-model-object" class="nav-link" data-scroll-target="#anova-table-w-anova-function-using-linear-model-object">ANOVA Table w/ <code>anova()</code> function using linear model object</a></li>
-  <li><a href="#results-from-just-the-one-way-anova-test" id="toc-results-from-just-the-one-way-anova-test" class="nav-link" data-scroll-target="#results-from-just-the-one-way-anova-test">Results from just the one-way ANOVA test:</a></li>
-  </ul>
-</li>
-  <li>
-<a href="#extra-info-false-discovery-rate" id="toc-extra-info-false-discovery-rate" class="nav-link" data-scroll-target="#extra-info-false-discovery-rate">(Extra info) False Discovery Rate</a>
-  <ul class="collapse">
-<li><a href="#another-type-of-p-value-adjustment-for-multiple-comparisons---used-most-often-for-genetics-analysis" id="toc-another-type-of-p-value-adjustment-for-multiple-comparisons---used-most-often-for-genetics-analysis" class="nav-link" data-scroll-target="#another-type-of-p-value-adjustment-for-multiple-comparisons---used-most-often-for-genetics-analysis">(another type of p-value adjustment for multiple comparisons - used most often for genetics analysis)</a></li>
-  </ul>
-</li>
-  </ul><div class="toc-actions"><ul><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/Compare_multiple_means.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
+  <li><a href="#optional-one-way-anova-hypothesis-test" id="toc-optional-one-way-anova-hypothesis-test" class="nav-link" data-scroll-target="#optional-one-way-anova-hypothesis-test">(Optional) One-way ANOVA (hypothesis test)</a></li>
+  <li><a href="#extra-info-false-discovery-rate" id="toc-extra-info-false-discovery-rate" class="nav-link" data-scroll-target="#extra-info-false-discovery-rate">(Extra info) False Discovery Rate</a></li>
+  </ul><div class="toc-actions"><ul class="collapse"><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/Compare_multiple_means.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block default"><div class="quarto-title">

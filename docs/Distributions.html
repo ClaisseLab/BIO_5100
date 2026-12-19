@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -78,14 +78,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-6453f418aeef366c23116eb9cb0b6816.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-1242ccc02940432acd87c1b818d9cd49.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-39188f4d8b4d42bf3863292482db0b96.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -345,7 +345,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
-  <ul>
+  <ul class="collapse">
   <li><a href="#getting-started" id="toc-getting-started" class="nav-link active" data-scroll-target="#getting-started">Getting Started</a>
   <ul class="collapse">
   <li><a href="#load-packages" id="toc-load-packages" class="nav-link" data-scroll-target="#load-packages">Load Packages</a></li>
@@ -361,50 +361,26 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#histograms" id="toc-histograms" class="nav-link" data-scroll-target="#histograms">Histograms</a>
   <ul class="collapse">
   <li><a href="#ggplot2-reference-pages" id="toc-ggplot2-reference-pages" class="nav-link" data-scroll-target="#ggplot2-reference-pages">ggplot2 reference pages</a></li>
-  <li><a href="#histogram-of-length-for-all-fish" id="toc-histogram-of-length-for-all-fish" class="nav-link" data-scroll-target="#histogram-of-length-for-all-fish">Histogram of length for all fish</a>
-  <ul class="collapse">
-  <li><a href="#specify-number-of-bins" id="toc-specify-number-of-bins" class="nav-link" data-scroll-target="#specify-number-of-bins">Specify number of bins</a></li>
-  <li><a href="#specify-the-binwidth" id="toc-specify-the-binwidth" class="nav-link" data-scroll-target="#specify-the-binwidth">Specify the binwidth</a></li>
-  </ul></li>
+  <li><a href="#histogram-of-length-for-all-fish" id="toc-histogram-of-length-for-all-fish" class="nav-link" data-scroll-target="#histogram-of-length-for-all-fish">Histogram of length for all fish</a></li>
   <li><a href="#a-faceted-histogram" id="toc-a-faceted-histogram" class="nav-link" data-scroll-target="#a-faceted-histogram">A faceted histogram</a></li>
   <li><a href="#facet-by-two-categorical-variables" id="toc-facet-by-two-categorical-variables" class="nav-link" data-scroll-target="#facet-by-two-categorical-variables">Facet by two categorical variables</a></li>
-  <li><a href="#histograms-with-skewed-distributions" id="toc-histograms-with-skewed-distributions" class="nav-link" data-scroll-target="#histograms-with-skewed-distributions">Histograms with skewed distributions</a>
-  <ul class="collapse">
-  <li><a href="#does-the-sex-variable-have-an-effect-on-the-distribution" id="toc-does-the-sex-variable-have-an-effect-on-the-distribution" class="nav-link" data-scroll-target="#does-the-sex-variable-have-an-effect-on-the-distribution"><em>Does the sex variable have an effect on the distribution?</em></a></li>
-  </ul></li>
+  <li><a href="#histograms-with-skewed-distributions" id="toc-histograms-with-skewed-distributions" class="nav-link" data-scroll-target="#histograms-with-skewed-distributions">Histograms with skewed distributions</a></li>
   <li><a href="#compare-mean-to-medium-to-assess-skew" id="toc-compare-mean-to-medium-to-assess-skew" class="nav-link" data-scroll-target="#compare-mean-to-medium-to-assess-skew">Compare mean to medium to assess skew</a></li>
   <li><a href="#add-vertical-lines-with-geom_vline" id="toc-add-vertical-lines-with-geom_vline" class="nav-link" data-scroll-target="#add-vertical-lines-with-geom_vline">Add vertical lines with geom_vline()</a></li>
   <li><a href="#specify-x-axis-tick-marks-with-scale_x_continuous" id="toc-specify-x-axis-tick-marks-with-scale_x_continuous" class="nav-link" data-scroll-target="#specify-x-axis-tick-marks-with-scale_x_continuous">Specify x-axis tick marks with scale_x_continuous()</a></li>
   </ul></li>
   <li><a href="#nas---this-produced-nas-what-is-an-na" id="toc-nas---this-produced-nas-what-is-an-na" class="nav-link" data-scroll-target="#nas---this-produced-nas-what-is-an-na">NAs - This produced NAs (What is an NA?)</a>
   <ul class="collapse">
-  <li><a href="#using-help-files" id="toc-using-help-files" class="nav-link" data-scroll-target="#using-help-files">Using Help Files</a>
-  <ul class="collapse">
-  <li><a href="#add-argument-na.rm-t-remove-nas-to-mean-median" id="toc-add-argument-na.rm-t-remove-nas-to-mean-median" class="nav-link" data-scroll-target="#add-argument-na.rm-t-remove-nas-to-mean-median">Add argument <code>na.rm = T</code> (remove NA’s) to ‘mean()’ &amp; ‘median()’</a></li>
-  </ul></li>
-  <li><a href="#use-filter-to-select-or-exclude-rows-that-contain-extreme-values" id="toc-use-filter-to-select-or-exclude-rows-that-contain-extreme-values" class="nav-link" data-scroll-target="#use-filter-to-select-or-exclude-rows-that-contain-extreme-values">Use filter() to select or exclude rows that contain extreme values</a>
-  <ul class="collapse">
-  <li><a href="#describe-the-distribution" id="toc-describe-the-distribution" class="nav-link" data-scroll-target="#describe-the-distribution">Describe the distribution:</a></li>
-  </ul></li>
+  <li><a href="#using-help-files" id="toc-using-help-files" class="nav-link" data-scroll-target="#using-help-files">Using Help Files</a></li>
+  <li><a href="#use-filter-to-select-or-exclude-rows-that-contain-extreme-values" id="toc-use-filter-to-select-or-exclude-rows-that-contain-extreme-values" class="nav-link" data-scroll-target="#use-filter-to-select-or-exclude-rows-that-contain-extreme-values">Use filter() to select or exclude rows that contain extreme values</a></li>
   <li><a href="#na_if-to-replace-values-with-nas" id="toc-na_if-to-replace-values-with-nas" class="nav-link" data-scroll-target="#na_if-to-replace-values-with-nas">na_if() to replace values with NAs</a></li>
   </ul></li>
   <li><a href="#cv-coefficient-of-variation" id="toc-cv-coefficient-of-variation" class="nav-link" data-scroll-target="#cv-coefficient-of-variation">cv (coefficient of variation)</a></li>
   <li><a href="#r-errors-warnings" id="toc-r-errors-warnings" class="nav-link" data-scroll-target="#r-errors-warnings">R Errors &amp; warnings</a></li>
-  <li><a href="#boxplots" id="toc-boxplots" class="nav-link" data-scroll-target="#boxplots">Boxplots</a>
-  <ul class="collapse">
-  <li><a href="#we-can-see-this-from-the-descriptive-statistics" id="toc-we-can-see-this-from-the-descriptive-statistics" class="nav-link" data-scroll-target="#we-can-see-this-from-the-descriptive-statistics">We can see this from the descriptive statistics:</a></li>
-  </ul></li>
-  <li><a href="#assignment-2-practice-exploratory-data-analysis" id="toc-assignment-2-practice-exploratory-data-analysis" class="nav-link" data-scroll-target="#assignment-2-practice-exploratory-data-analysis">(Assignment 2 practice) Exploratory data analysis</a>
-  <ul class="collapse">
-  <li><a href="#for-each-analysis-make" id="toc-for-each-analysis-make" class="nav-link" data-scroll-target="#for-each-analysis-make">For each analysis make:</a></li>
-  <li><a href="#gonad-weight-all-fish-histogram-boxplot-individual-value-plot-and-descriptive-stats" id="toc-gonad-weight-all-fish-histogram-boxplot-individual-value-plot-and-descriptive-stats" class="nav-link" data-scroll-target="#gonad-weight-all-fish-histogram-boxplot-individual-value-plot-and-descriptive-stats"><strong>Gonad weight, <u>all fish</u></strong> (histogram, boxplot, individual value plot, and descriptive stats)</a></li>
-  <li><a href="#describe-the-distribution-1" id="toc-describe-the-distribution-1" class="nav-link" data-scroll-target="#describe-the-distribution-1">Describe the distribution:</a></li>
-  <li><a href="#gonad-weight-by-sex-histogram-boxplot-individual-value-plot-and-descriptive-stats" id="toc-gonad-weight-by-sex-histogram-boxplot-individual-value-plot-and-descriptive-stats" class="nav-link" data-scroll-target="#gonad-weight-by-sex-histogram-boxplot-individual-value-plot-and-descriptive-stats"><strong>Gonad weight <u>by sex</u></strong> (histogram, boxplot, individual value plot, and descriptive stats)</a></li>
-  <li><a href="#gonad-weight-by-location" id="toc-gonad-weight-by-location" class="nav-link" data-scroll-target="#gonad-weight-by-location"><strong>Gonad weight <u>by location</u></strong></a></li>
-  <li><a href="#gonad-weight-by-sex-location-histogram-boxplot-individual-value-plot-and-descriptive-stats" id="toc-gonad-weight-by-sex-location-histogram-boxplot-individual-value-plot-and-descriptive-stats" class="nav-link" data-scroll-target="#gonad-weight-by-sex-location-histogram-boxplot-individual-value-plot-and-descriptive-stats"><strong>Gonad weight <u>by sex &amp; location</u></strong> (histogram, boxplot, individual value plot, and descriptive stats)</a></li>
-  </ul></li>
+  <li><a href="#boxplots" id="toc-boxplots" class="nav-link" data-scroll-target="#boxplots">Boxplots</a></li>
+  <li><a href="#assignment-2-practice-exploratory-data-analysis" id="toc-assignment-2-practice-exploratory-data-analysis" class="nav-link" data-scroll-target="#assignment-2-practice-exploratory-data-analysis">(Assignment 2 practice) Exploratory data analysis</a></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/Distributions.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
+<div class="toc-actions"><ul class="collapse"><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/Distributions.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -1338,22 +1314,22 @@ $ fishing_level &lt;chr&gt; "low", "high", "medium", "prohibited", "medium", "me
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="co">#Provides the summary output for each variable (column) in the data.frame</span></span>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(dat_yt)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>     sex              length_cm       gonad_wt_g    home_range_m2   
- Length:100         Min.   :13.40   Min.   : 2.00   Min.   : 0.200  
- Class :character   1st Qu.:16.00   1st Qu.: 7.80   1st Qu.: 2.575  
- Mode  :character   Median :18.15   Median :10.25   Median : 6.650  
-                    Mean   :17.99   Mean   :11.48   Mean   :11.699  
-                    3rd Qu.:20.10   3rd Qu.:14.90   3rd Qu.:13.325  
-                    Max.   :22.70   Max.   :24.30   Max.   :69.800  
-                                    NA's   :2                       
-    gut_wt_g      parasites    location fishing_level     
- Min.   :0.00   Min.   :0.00   1:25     Length:100        
- 1st Qu.:0.70   1st Qu.:6.00   2:25     Class :character  
- Median :1.50   Median :7.00   3:25     Mode  :character  
- Mean   :1.53   Mean   :6.14   4:25                       
- 3rd Qu.:2.20   3rd Qu.:8.00                              
- Max.   :3.00   Max.   :8.00                              
- NA's   :2                                                </code></pre>
+<pre><code>        sex        length_cm       gonad_wt_g    home_range_m2   
+ Length   :100   Min.   :13.40   Min.   : 2.00   Min.   : 0.200  
+ N.unique :  2   1st Qu.:16.00   1st Qu.: 7.80   1st Qu.: 2.575  
+ N.blank  :  0   Median :18.15   Median :10.25   Median : 6.650  
+ Min.nchar:  1   Mean   :17.99   Mean   :11.48   Mean   :11.699  
+ Max.nchar:  1   3rd Qu.:20.10   3rd Qu.:14.90   3rd Qu.:13.325  
+                 Max.   :22.70   Max.   :24.30   Max.   :69.800  
+                                 NAs    :2                       
+    gut_wt_g      parasites    location   fishing_level
+ Min.   :0.00   Min.   :0.00   1:25     Length   :100  
+ 1st Qu.:0.70   1st Qu.:6.00   2:25     N.unique :  4  
+ Median :1.50   Median :7.00   3:25     N.blank  :  0  
+ Mean   :1.53   Mean   :6.14   4:25     Min.nchar:  3  
+ 3rd Qu.:2.20   3rd Qu.:8.00            Max.nchar: 10  
+ Max.   :3.00   Max.   :8.00                           
+ NAs    :2                                             </code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="co"># The function skim from the skimr package provides a similar output, but it also works with dplyr functions (&amp; more examples of this in code chunks further down):</span></span>
 <span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>dat_yt <span class="sc">|&gt;</span> </span>

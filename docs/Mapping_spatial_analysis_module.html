@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -76,14 +76,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-6453f418aeef366c23116eb9cb0b6816.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-1242ccc02940432acd87c1b818d9cd49.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-27b9f889d6e109d015426ac4f274b7e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-39188f4d8b4d42bf3863292482db0b96.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-de9db9a8a80fc256bf591b8a69c26ad3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -343,32 +343,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
-  <ul>
+  <ul class="collapse">
   <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning objectives</a></li>
   <li><a href="#before-class-watch-overview-videos" id="toc-before-class-watch-overview-videos" class="nav-link" data-scroll-target="#before-class-watch-overview-videos">Before class: Watch overview videos</a></li>
-  <li><a href="#start-here-layering-spatial-data-with-sf-and-ggplot2" id="toc-start-here-layering-spatial-data-with-sf-and-ggplot2" class="nav-link" data-scroll-target="#start-here-layering-spatial-data-with-sf-and-ggplot2">Start here: layering spatial data with <em>sf</em> and <em>ggplot2</em></a>
-  <ul class="collapse">
-  <li><a href="#important-reminder-gis-shapefiles" id="toc-important-reminder-gis-shapefiles" class="nav-link" data-scroll-target="#important-reminder-gis-shapefiles">Important reminder GIS shapefiles</a></li>
-  </ul></li>
-  <li><a href="#raster-data-with-terra" id="toc-raster-data-with-terra" class="nav-link" data-scroll-target="#raster-data-with-terra">Raster data with <em>terra</em></a>
-  <ul class="collapse">
-  <li><a href="#tutorial-introduction-to-working-with-raster-data-in-r" id="toc-tutorial-introduction-to-working-with-raster-data-in-r" class="nav-link" data-scroll-target="#tutorial-introduction-to-working-with-raster-data-in-r">(Tutorial) Introduction to Working with Raster Data in R</a></li>
-  <li><a href="#another-tutorial-introduction-to-rasters-with-terra-from-a-lab-at-ucsb" id="toc-another-tutorial-introduction-to-rasters-with-terra-from-a-lab-at-ucsb" class="nav-link" data-scroll-target="#another-tutorial-introduction-to-rasters-with-terra-from-a-lab-at-ucsb">(Another Tutorial) Introduction to rasters with <code>terra</code> from a lab at UCSB</a></li>
-  <li><a href="#tidyterra-official-vignettes-reference" id="toc-tidyterra-official-vignettes-reference" class="nav-link" data-scroll-target="#tidyterra-official-vignettes-reference">tidyterra Official Vignettes &amp; Reference</a></li>
-  </ul></li>
-  <li><a href="#additional-mapping-resources" id="toc-additional-mapping-resources" class="nav-link" data-scroll-target="#additional-mapping-resources">Additional mapping resources</a>
-  <ul class="collapse">
-  <li><a href="#maps-ggplot2-elegant-graphics-for-data-analysis" id="toc-maps-ggplot2-elegant-graphics-for-data-analysis" class="nav-link" data-scroll-target="#maps-ggplot2-elegant-graphics-for-data-analysis">Maps: <code>ggplot2</code>, Elegant Graphics for Data Analysis</a></li>
-  </ul></li>
-  <li><a href="#obtaining-map-boundaries-countrystate-outlines-in-r" id="toc-obtaining-map-boundaries-countrystate-outlines-in-r" class="nav-link" data-scroll-target="#obtaining-map-boundaries-countrystate-outlines-in-r">Obtaining map boundaries (country/state outlines) in R</a>
-  <ul class="collapse">
-  <li><a href="#rnaturalearth-broad-global-map-data" id="toc-rnaturalearth-broad-global-map-data" class="nav-link" data-scroll-target="#rnaturalearth-broad-global-map-data"><em>rnaturalearth</em>: broad global map data</a></li>
-  <li><a href="#tigris-detailed-u.s.-census-geographies" id="toc-tigris-detailed-u.s.-census-geographies" class="nav-link" data-scroll-target="#tigris-detailed-u.s.-census-geographies"><em>tigris</em>: detailed U.S. Census geographies</a></li>
-  </ul></li>
+  <li><a href="#start-here-layering-spatial-data-with-sf-and-ggplot2" id="toc-start-here-layering-spatial-data-with-sf-and-ggplot2" class="nav-link" data-scroll-target="#start-here-layering-spatial-data-with-sf-and-ggplot2">Start here: layering spatial data with <em>sf</em> and <em>ggplot2</em></a></li>
+  <li><a href="#raster-data-with-terra" id="toc-raster-data-with-terra" class="nav-link" data-scroll-target="#raster-data-with-terra">Raster data with <em>terra</em></a></li>
+  <li><a href="#additional-mapping-resources" id="toc-additional-mapping-resources" class="nav-link" data-scroll-target="#additional-mapping-resources">Additional mapping resources</a></li>
+  <li><a href="#obtaining-map-boundaries-countrystate-outlines-in-r" id="toc-obtaining-map-boundaries-countrystate-outlines-in-r" class="nav-link" data-scroll-target="#obtaining-map-boundaries-countrystate-outlines-in-r">Obtaining map boundaries (country/state outlines) in R</a></li>
   <li><a href="#spatial-data-concepts-file-formats-and-coordinate-systems" id="toc-spatial-data-concepts-file-formats-and-coordinate-systems" class="nav-link" data-scroll-target="#spatial-data-concepts-file-formats-and-coordinate-systems">Spatial data concepts, file formats, and coordinate systems</a></li>
   <li><a href="#complete-books-and-longer-references" id="toc-complete-books-and-longer-references" class="nav-link" data-scroll-target="#complete-books-and-longer-references">Complete books and longer references</a></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/Mapping_spatial_analysis_module.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
+<div class="toc-actions"><ul class="collapse"><li><a href="https://github.com/ClaisseLab/BIO_5100/blob/main/Mapping_spatial_analysis_module.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">

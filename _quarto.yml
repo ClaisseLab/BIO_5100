@@ -9,7 +9,7 @@ website:
   site-url: https://claisselab.github.io/BIO_5100
   back-to-top-navigation: true
 
-  # Provides links to the source files beside the table of contents
+  # Provides links to source files beside the table of contents
   repo-url: https://github.com/ClaisseLab/BIO_5100
   repo-actions: [source]
 
@@ -44,13 +44,33 @@ website:
 
 format:
   html:
+    # Website appearance
     theme:
-      light: flatly
+      light: cosmo
       dark: darkly
     respect-user-color-scheme: true
     css: styles.css
+
+    # Text readability
+    fontsize: 17px
+    linestretch: 1.6
+
+    # Table of contents and navigation
     toc: true
+    toc-depth: 2
     smooth-scroll: true
+
+    # R code appearance and functionality
+    syntax-highlighting:
+      light: arrow
+      dark: github
+    code-copy: true
+    code-overflow: wrap
+    code-block-bg: true
+    code-block-border-left: true
+    code-link: true
+
+    # External links
     link-external-icon: true
     link-external-newwindow: true
 
